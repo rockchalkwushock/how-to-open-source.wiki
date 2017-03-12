@@ -54,5 +54,28 @@ Snapshots:   0 total
 Time:        1.63s
 Ran all test suites.
 ```
+## Updating Travis CI
+
+Now we need to update our `.travis.yml` so our it will call our tests. We will want to test our code prior to releasing it so that if testing fails our release is never made and we can troubleshoot what the failure was:
+
+_.travis.yml_
+```yaml
+language: node_js
+cache:
+  directories:
+    - node_modules
+notifications:
+  email: false
+node_js:
+  - '7'
+  - '6'
+  - '4'
+before_script:
+  - npm prune
+script:
+  - npm run test:coverage
+after_success:
+  - npm run semantic-release
+```
 
 Great! So our code is passing all the tests and let me tell you being a Jayhawk fan this a pretty sweet package 😉 
