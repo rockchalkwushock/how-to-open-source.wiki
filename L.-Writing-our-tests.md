@@ -56,7 +56,7 @@ Ran all test suites.
 ```
 ## Updating Travis CI
 
-Now we need to update our `.travis.yml` so our it will call our tests. We will want to test our code prior to releasing it so that if testing fails our release is never made and we can troubleshoot what the failure was:
+Now we need to update our `.travis.yml` so it will call our tests. We will want to test our code prior to releasing it so that if testing fails our release is never made and we can troubleshoot what the failure was. We will also set it to only test our _master_ branch as that is the code that will be getting published to `npm`. As we accrue other branches for _features_ or _api updates_ we can add them to this list:
 
 _.travis.yml_
 ```yaml
@@ -64,6 +64,9 @@ language: node_js
 cache:
   directories:
     - node_modules
+branches:
+  only:
+    - master
 notifications:
   email: false
 node_js:
