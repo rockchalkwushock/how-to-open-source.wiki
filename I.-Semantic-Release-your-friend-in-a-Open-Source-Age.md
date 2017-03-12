@@ -1,4 +1,4 @@
-Yogi is itching to get started, but we still need to handle something first and that is automating our publishing process with `semantic-release`. If you choose to forgo using this awesome tool here is a quick run down of what you will be doing in your CLI as frequently as you push code:
+We are going to automate our publishing process with `semantic-release`. If you choose to forgo using this awesome tool here is a quick run down of what you will be doing in your CLI as frequently as you push code:
 
 ```bash
 ### Add feature, Patch bug, etc.
@@ -34,6 +34,7 @@ Yellow-Stone:picnic-basket-generator yogibear$ semantic-release-cli setup
 ```
 
 Now if you look at your project you will notice some things have been added:
+
 1. There is now a `.travis.yml` file present.
 2. The `package.json` has been updated.
 
@@ -73,7 +74,7 @@ _`package.json`_
     "url": "https://github.com/theRealSlimYogi/picnic-basket-generator.git"
   },
   "keywords": ["picnic-baskets"],
-  "author": "Yogi <yogi_bear1961@gmail.com> (https://www.stealingUrBaskets.com)",
+  "author": "Yogi Bear <yogibear1961@gmail.com> (https://www.stealingUrBaskets.com)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/theRealSlimYogi/picnic-basket-generator/issues"
@@ -91,7 +92,7 @@ So a few things changed in our PJ:
 
 If you notice the script that has been added will run after Travis CI has finished executing and exit's with `success`. Now when we `push` to the repository our testing will run and if it passes `semantic-release` will _publish_ our package. If the testing fails it will not _publish_ saving our consumers from getting a broken version.
 
-If you want you can change your `version` back to whatever you are wanting to start with. I will go with: `"0.1.0-alpha.0` for right now.
+If you want you can change your `version` back to whatever you are wanting to start with. I will go with: `"0.1.0-beta.0` for right now.
 
 Something that I have not really discussed at the this point and I'm sure many are thinking to themselves:
 
