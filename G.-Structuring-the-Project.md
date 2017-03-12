@@ -4,7 +4,7 @@ Obviously this is really up to the developer but a simple structure could be som
 picnic-basket-generator/
   src/
     index.js
-  test/
+  __tests__/
     index.test.js
   LICENSE
   package.json
