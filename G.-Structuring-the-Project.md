@@ -1,7 +1,7 @@
 # File Structure 
 Obviously this is really up to the developer but a simple structure could be something like:
 ```plaintext
-open-source-project/
+picnic-basket-generator/
   __tests__/
     index.test.js
   src/
