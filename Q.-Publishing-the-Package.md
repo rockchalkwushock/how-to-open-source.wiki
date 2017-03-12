@@ -46,3 +46,12 @@ Date:   Thu Mar 9 21:55:32 2017 -0600
 ```bash
 Yellow-Stone:picnic-basket-generator yogibear$ git push
 ```
+## Checking out our package
+```bash
+Yellow-Stone:picnic-basket-generator yogibear$ npm info
+```
+What this command returns should look pretty familiar:
+```json
+
+
+```
