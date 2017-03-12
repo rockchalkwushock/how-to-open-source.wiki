@@ -88,3 +88,13 @@ after_success:
   - npm run report-coverage
   - npm run semantic-release
 ```
+
+## Cleaning directories
+You might want to clean out directories prior to building and to do so across all OS's you can make use of a package called `rimraf`.
+```bash
+Yellow-Stone:picnic-basket-generator yogibear$ npm i -D rimraf
+```
+```json
+"pre-build": "rimraf lib dist coverage package *.tgz",
+```
+Using the git-hook `pre-build` now before our `build` script is ran these directories will be removed from the project directory.
