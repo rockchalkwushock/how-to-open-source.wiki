@@ -23,3 +23,20 @@ package/
   package.json
   README.md
 ```
+
+## Actually running the package
+I made a script for running the package locally right from inside the actual package & created `sandbox.js` for giving the package a go:
+```json
+"test:package": "babel-node sandbox.js",
+```
+
+_sandbox.js_
+```javascript
+const rcjh = require('./package/lib').rcjh;
+// OR
+import { rcjh } from './package/lib';
+
+const result = rcjh();
+
+console.log(result); // ROCK CHALK JAYHAWK, KU!
+```
