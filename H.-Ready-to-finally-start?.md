@@ -1,4 +1,4 @@
-Yogi is very ready to being coding but there are still some things that need to be done before we get started writing the actual code for our project:
+I know you are ready to being coding, but there are still some things that need to be done before we get started writing the actual code for our project:
 
 ### More configurations...
 1. [Ignoring files](https://github.com/rockchalkwushock/how-to-open-source/wiki/H:1.-Ignoring-Files)
