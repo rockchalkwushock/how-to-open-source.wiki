@@ -3,9 +3,9 @@
 Sorry for my slang but PJ is short for `package.json`. How much do you know about your homie PJ? Well for publishing to NPM you better get to know him pretty well! In this seciton we will dive in to the important parts you need to understand. As always if you want to know more...go [here](https://docs.npmjs.com/getting-started/using-a-package.json).
 
 So what do you need to know and what is important to publishing your first project? It's kind of important to let people know a few things:
-- `"name": "picnic-basket-generator"` What do we call your do-hicky or better yet how do we search for it?
+- `"name": "open-source-project"` What do we call your do-hicky or better yet how do we search for it?
 - `"version": "0.1.0"` What version is this? Is it stable, alpha, beta, rc?
-- `"description": ""` Short description of your project.
+- `"description": "My first open source project"` Short description of your project.
 - `"author": "Your Name <email> (website)"` Get your name out there and let people know who made this awesome piece of tech!
 - `"homepage": ""` Where is the project found? You can link to your README or if you have a website for the tech link it here!
 - `"license": "MIT"` [This is open source...license it!](https://help.github.com/articles/licensing-a-repository/)
@@ -49,7 +49,7 @@ This can be handled 1 of 2 ways; however if you read #10 on this [list](https://
 An example of what you might find in a typical package:
 ```plaintext
 node_modules/
-  picnic-basket-generator/
+  open-source-project/
     dist/
     LICENSE
     package.json
@@ -61,4 +61,4 @@ Some packages choose to add `node_modules`, `CHANGELOG.md`, etc. Some will even 
 
 Probably not any of your testing, examples, api docs, config files for development.
 
-I would say `picnic-basket-generator` provides the consumer with the bare minimum you should provide; but that is just my opinion, and I haven't even published yet so your grain of salt should be the size of the salt mines in Hutchinson, Kansas!
+I would say `open-source-project` provides the consumer with the bare minimum you should provide; but that is just my opinion, and I haven't even published yet so your grain of salt should be the size of the salt mines in Hutchinson, Kansas!
