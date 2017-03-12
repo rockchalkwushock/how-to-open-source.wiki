@@ -1,56 +1,58 @@
-Now Yogi is ready to begin writing his tests.
-
 ## The Test
 
-_sum.test.js_
+_rcjh.test.js_
 ```javascript
-import sum from '../src/sum';
+import rcjh from '../src/rcjh';
 
-test('adds 1 + 2 to equal 3', () => {
-  const actual = sum(1, 2);
-  const expected = 3;
+test('returns: ROCK CHALK JAYHAWK, KU!', () => {
+  const actual = rcjh();
+  const expected = 'ROCK CHALK JAYHAWK, KU!';
   expect(actual).toEqual(expected);
 });
 ```
 
 I realize that `actual` and `expected` are not really needed you could just write this all as one line,
 ```javascript
-test('adds 1 + 2 to equal 3', () => {
-  expect(sum(1, 2)).toEqual(3);
+import rcjh from '../src/rcjh';
+
+test('returns: ROCK CHALK JAYHAWK, KU!', () => {
+  expect(rcjh()).toEqual('ROCK CHALK JAYHAWK, KU!');
 });
 ```
 but for the sake of reading in plain English I find this nice.
 
-I hope you have realized at this point you can't run `npm test` yet because our `sum.js` does not exist.
+If you try to run `npm test` our test will fail because their is no code to match the test so let's write that now:
 
 ## The Code
 
-_src/sum.js_
+_src/rcjh.js_
 ```javascript
-const sum = (a, b) => a + b;
+const rcjh = () => 'ROCK CHALK JAYHAWK, KU!';
 
-export default sum;
+export default rcjh;
 ```
 
 _src/index.js_
 ```javascript
-import sum from './sum';
+import rcjh from './rcjh';
 
-export { sum };
+export { rcjh };
 ```
 
 ## Executing the Tests
 ```bash
 Yellow-Stone:picnic-basket-generator yogibear$ npm test
-> how-to-open-source@0.1.0-beta.0 test /Users/codybrunner/Desktop/how-to-open-source
-> cross-env BABEL_ENV=commonjs jest --config=.jestconfig.json
+> picnic-basket-generator@0.1.0-beta.0 test /Users/yogibear/Desktop/picnic-basket-generator
+> cross-env BABEL_ENV=commonjs jest --config=.jestConfig.json
 
- PASS  __tests__/sum.test.js
-  ✓ adds 1 + 2 to equal 3 (5ms)
+ PASS  __tests__/rcjh.test.js
+  ✓ returns: ROCK CHALK JAYHAWK, KU! (3ms)
 
 Test Suites: 1 passed, 1 total
 Tests:       1 passed, 1 total
 Snapshots:   0 total
-Time:        1.617s
+Time:        1.63s
 Ran all test suites.
 ```
+
+Great! So our code is passing all the tests and let me tell you being a Jayhawk fan this a pretty sweet package 😉 
