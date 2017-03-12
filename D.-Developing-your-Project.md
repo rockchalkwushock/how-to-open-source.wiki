@@ -18,7 +18,3 @@ I'm leaving out a crucial step here in the development of your first open source
 For those not into that level of brevity: _KEEP IT SIMPLE STUPID_.
 
 Your first release does not need to be the next `react`. I know it sounds like a real career booster, but I'm sure [Dan Abramov](https://github.com/gaearon) & [Andrew Clark](https://github.com/acdlite) had done a few open source projects and maybe like a minute or two of coding before they banged out a little old package called `redux`.
-
-## What is Yogi up to?
-
-Yogi is going to build a React Component that will render out picnic baskets to the DOM as our example goes on.
