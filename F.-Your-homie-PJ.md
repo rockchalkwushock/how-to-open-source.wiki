@@ -62,3 +62,5 @@ Some packages choose to add `node_modules`, `CHANGELOG.md`, etc. Some will even 
 Probably not any of your testing, examples, api docs, config files for development.
 
 I would say `picnic-basket-generator` provides the consumer with the bare minimum you should provide; but that is just my opinion, and I haven't even published yet so your grain of salt should be the size of the salt mines in Hutchinson, Kansas!
+
+For more information on all the elements of the `package.json` visit [NPM](https://docs.npmjs.com/files/package.json).
