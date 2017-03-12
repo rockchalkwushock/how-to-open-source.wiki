@@ -3,7 +3,7 @@ I realize there are several manners of _building_ or _bundling_ code so feel fre
 ## Building the Config
 This will be a little different than using `webpack` to bundle code that will run an application. First let's install `webpack`:
 ```bash
-Yellow-Stone:picnic-basket-generator yogibear$ npm i -D webpack
+Yellow-Stone:picnic-basket-generator yogibear$ npm i -D babel-loader webpack
 ```
 
 > I'm a fan of writing in ES6 at all times and to do so even with your config all you need to do is post-fix `webpack.config` with `babel`: `webpack.config.babel`.
