@@ -10,26 +10,26 @@ Great you are back! It was painless right? Now go open up your terminal/command 
 Once again I am _assuming_ you know your way around the terminal and at least enough commands to be dangerous to yourself and any machine you are on. We will start with logging into your NPM account via the command line:
 
 ```bash
-myMachine:~ me$ npm login
-Username: me
+Yellow-Stone:~ yogibear$ npm login
+Username: yogibear
 Password: ******
-Email: me@gmail.com
+Email: yogibear1961@gmail.com
 ```
 Now if you run the following you will see that you now have a `.npmrc` file:
 ```bash
-myMachine:~ me$ ls -alt
+Yellow-Stone:~ yogibear$ ls -alt
 -rw-------     1 me  staff     288 Mar  9 22:13 .npmrc
 ```
 
 ## Setting up your NPM configuration
 Now go ahead and type in the following commands to populate that `.npmrc`. This is what NPM will read from for initial setup to your `package.json`:
 ```bash
-myMachine:~ me$ npm set init-author-name Me Myself
-myMachine:~ me$ npm set init-author-email me@gmail.com
-myMachine:~ me$ npm set init-author-url https://www.mySite.com
-myMachine:~ me$ npm set init-author-license MIT ### preferential: default ISC
-myMachine:~ me$ npm set init-version 0.1.0 ### preferential: default 1.0.0
-myMachine:~ me$ npm set save-exact true
+Yellow-Stone:~ yogibear$ npm set init-author-name Yogi Bear
+Yellow-Stone:~ yogibear$ npm set init-author-email yogibear1961@gmail.com
+Yellow-Stone:~ yogibear$ npm set init-author-url https://www.stealingUrBaskets.com
+Yellow-Stone:~ yogibear$ npm set init-author-license MIT ### preferential: default ISC
+Yellow-Stone:~ yogibear$ npm set init-version 0.1.0 ### preferential: default 1.0.0
+Yellow-Stone:~ yogibear$ npm set save-exact true
 ```
 Let's do a quick timeout to discuss `save-exact`. This setting will tell NPM that whenever you _install_ a dependency to only grab the exact version. So for example at the time of this being written `redux` is at v3.6.0. So in our package.json we will see `"redux": "3.6.0"`. No `^` or `~` just the exact current stable version. So why would you want to do this? Well as I've found out from my own small projects managing dependecies can be a real pain in the you know what! Should their be a SemVer issue or a _breaking change_ is accidently pushed out for one of your projects dependencies this is a great way to protect yourself from it while you wait for a patch to come out.
 
@@ -40,12 +40,12 @@ Read #5 on this [list](https://nodesource.com/blog/eleven-npm-tricks-that-will-k
 
 If you go into your `.npmrc` now you will see the following:
 ```bash
-myMachine:~ me$ vi .npmrc
+Yellow-Stone:~ yogibear$ vi .npmrc
 ####################################
 //registry.npmjs.org/:_authToken=<SuperSecretDobuleProbation>
-init-author-name=Me Myself
-init-author-email=me@gmail.com
-init-author-url=https://www.mySite.com
+init-author-name=Yogi Bear
+init-author-email=yogibear1961@gmail.com
+init-author-url=https://www.stealingUrBaskets.com
 init-author-license=MIT
 init-version=0.1.0
 save-exact=true
