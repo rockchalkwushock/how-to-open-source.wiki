@@ -50,8 +50,23 @@ Yellow-Stone:picnic-basket-generator yogibear$ git push
 ```bash
 Yellow-Stone:picnic-basket-generator yogibear$ npm info
 ```
-What this command returns should look pretty familiar:
+What this command returns should look pretty familiar the majority of it will be our PJ. I have pulled out the differences to explain what they are meaning:
 ```json
-
-
+{
+  "dist-tags": { "latest": "1.0.0" },
+  "versions": [ "1.0.0" ],
+  "maintainers": [ "yogibear <yogibear1961@gmail.com>" ],
+  "time": {
+    "modified": "2017-03-12T22:34:12.583Z",
+    "created": "2017-03-12T22:34:12.583Z",
+    "1.0.0": "2017-03-12T22:34:12.583Z"
+  },
+  "readmeFilename": "README.md",
+  "gitHead": "what head we are at",
+  "dist": {
+    "shasum": "SuperSecretDoubleProbation",
+    "tarball": "https://registry.npmjs.org/picnic-basket-generator/-/picnic-basket-generator-1.0.0.tgz"
+  },
+  "directories": {}
+}
 ```
