@@ -4,8 +4,7 @@ It's really a personal choice in how you want to approach the development phase 
 
 1. I, the owner & developer of this package will have a much greater understanding of my product from `import` to `export`.
 2. The testing is all written when I'm done writing the product, hells yeah!
-3. Writing the code to pass my test parameters seems a lot better in retrospect than writing my tests to do what my code does.
-4. Apparently this will save time and headaches...don't know haven't written a project using TDD yet.
+3. Writing the code to pass my test parameters seems a lot better in retrospect than writing my tests to do what my code does (very likely to have uncaught errors).
 
 A great article to get you started and understanding what TDD is can be found [here](https://medium.com/javascript-scene/tdd-the-rite-way-53c9b46f45e3#.srxp5eca7) from a grand wizard ninja of JS named [@ericelliot](https://github.com/ericelliott).
 
@@ -17,4 +16,4 @@ I'm leaving out a crucial step here in the development of your first open source
 
 For those not into that level of brevity: _KEEP IT SIMPLE STUPID_.
 
-Your first release does not need to be the next `react`. I know it sounds like a real career booster, but I'm sure [Dan Abramov](https://github.com/gaearon) & [Andrew Clark](https://github.com/acdlite) had done a few open source projects and maybe like a minute or two of coding before they banged out a little old package called `redux`.
+Your first release does not need to be the next `react`. I'm sure [Dan Abramov](https://github.com/gaearon) & [Andrew Clark](https://github.com/acdlite) had done a few open source projects and maybe like a minute or two of coding before they banged out a little old package called `redux`.
