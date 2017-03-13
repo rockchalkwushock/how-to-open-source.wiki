@@ -9,7 +9,7 @@ Yellow-Stone:picnic-basket-generator yogibear$ npm I -D commitizen cz-convention
 In our PJ we are going to add a few scripts & a config object now:
 ```json
 "scripts": {
-  "pre-commit": "run commands here before committing",
+  "precommit": "run commands here before committing",
   "commit": "git-cz"
 },
 "config": {
@@ -26,7 +26,7 @@ The `config` is just telling `commitizen` which adapter we want our contributors
 `husky` is going to make sure our git hooks are being ran, so when you run:
 ```bash
 Yellow-Stone:picnic-basket-generator yogibear$ npm run commit
-### npm run pre-commit will be ran before executing the commit script
+### npm run precommit will be ran before executing the commit script
 ```
 So before you commit code you can type-check, lint, test, etc.
 If you want to learn more about the git hooks available to you go [here](https://git-scm.com/docs/githooks)
