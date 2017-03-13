@@ -24,7 +24,7 @@ Snapshots:   0 total
 Time:        1.574s
 Ran all test suites.
 ```
-Now that we have a `coverage` directory with our coverage outputs lets setup code coverage with an external party. Their are many out there I feel [`codecov`](https://codecov.io) is the easiest to integrate with personally, but I've used [`coveralls`](https://coveralls.io) as well.
+Now that we have a `coverage` directory with our coverage outputs lets setup code coverage with an third-party. I feel [`codecov`](https://codecov.io) is the easiest to integrate with personally, but I've used [`coveralls`](https://coveralls.io) as well.
 ```bash
 Yellow-Stone:picnic-basket-generator yogibear$ npm i -D codecov
 ```
