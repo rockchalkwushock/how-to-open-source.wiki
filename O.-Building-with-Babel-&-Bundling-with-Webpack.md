@@ -6,18 +6,16 @@ This will be a little different than using `webpack` to bundle code that will ru
 Yellow-Stone:picnic-basket-generator yogibear$ npm i -D babel-loader webpack
 ```
 
-> I'm a fan of writing in ES6 at all times and to do so even with your config all you need to do is post-fix `webpack.config` with `babel`: `webpack.config.babel`.
-
-_webpack.config.babel.js_
+_webpack.config.js_
 ```javascript
-import { join } from 'path';
+const join = require('path').join;
 
-export default {
-  entry: join(__dirname, 'src'), // enter at our source code
+module.exports = {
+  entry: join(__dirname, 'src'), // where should webpack start bundling from?
   output: {
-    path: join(__dirname, 'dist'), // place our bundled code in a directory called dist.
-    library: 'how-to-open-source', // the name of our package
-    libraryTarget: 'umd' // how should webpack compile the code: see webpack's docs for other options.
+    path: join(__dirname, 'dist'), // what should the output directory be?
+    library: 'how-to-open-source', // name of the library
+    libraryTarget: 'umd' // What manner should the library be output in?
   },
   devtool: 'source-map',
   module: {
@@ -30,6 +28,7 @@ export default {
     ]
   }
 };
+
 ```
 
 ## Build Scripts
@@ -42,7 +41,7 @@ export default {
 }
 ```
 
-We will only be using `webpack` for bundling code that will go to the browser as a `<script>` but we still need to build our code as a library the consumer can use. Using `babel` we will transpile our code from ES6 to ES5 or CommonJS for our users to consume since it is still the standard at the time of this writing. We need to change where our code will be consumed from in our PJ as well:
+We will only be using `webpack` for bundling code that will go to the browser as a `<script>`; however, we still need to build our code as a library the consumer can use. Using `babel` we will transpile our code from ES6 to CommonJS for our users to consume since it is still the standard at the time of this writing. We need to change where our code will be consumed from in our PJ as well:
 ```json
   "browser": "dist/picnic-basket-generator.js",
   "main": "lib/index.js",
@@ -95,6 +94,6 @@ You might want to clean out directories prior to building and to do so across al
 Yellow-Stone:picnic-basket-generator yogibear$ npm i -D rimraf
 ```
 ```json
-"pre-build": "rimraf lib dist coverage package *.tgz",
+"prebuild": "rimraf  coverage dist lib package *.tgz",
 ```
-Using the git-hook `pre-build` now before our `build` script is ran these directories will be removed from the project directory.
+Using the git-hook `prebuild` now before our `build` script is ran these directories will be removed from the project directory.
