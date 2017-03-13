@@ -1,6 +1,8 @@
 > _PJ who?_
 
-Sorry for my slang but PJ is short for `package.json`. How much do you know about your homie PJ? Well for publishing to NPM you better get to know him pretty well! In this seciton we will dive in to the important parts you need to understand. As always if you want to know more...go [here](https://docs.npmjs.com/getting-started/using-a-package.json).
+Sorry for my slang but PJ is short for `package.json`. I will refer to it as PJ from here on because I'm lazy and it's less keystrokes. 😃 
+
+How much do you know about your homie PJ? Well for publishing to NPM you better get to know him pretty well! In this seciton we will dive in to the important parts you need to understand. As always if you want to know more...go [here](https://docs.npmjs.com/getting-started/using-a-package.json).
 
 So what do you need to know and what is important to publishing your first project? It's kind of important to let people know a few things:
 - `"name": "picnic-basket-generator"` What do we call your do-hicky or better yet how do we search for it?
@@ -23,7 +25,7 @@ const express = require('express');
 // OR
 import React from 'react';
 ```
-I'm going to dumb this down a lot; but basically when this code runs the Javascript Engine will say _hey what is react and where do I find it?_ So following the directory tree all the way to `"main":` we see that `react` is telling the JavaScript Engine look to `react.js` for all the need code if I am imported into a file:
+I'm going to dumb this down a lot; but basically when this code runs the Javascript Engine will say _hey what is react and where do I find it?_ So following the directory tree all the way to `"main":` we see that `react` is telling the JavaScript Engine look to `react.js` for all the need code if it is imported into a file:
 ```plaintext
 node_modules/
   react/
@@ -59,7 +61,7 @@ Some packages choose to add `node_modules`, `CHANGELOG.md`, etc. Some will even 
 
 > _What does my consumer need to use my package?_
 
-Probably not any of your testing, examples, api docs, config files for development.
+Probably not any of your testing, examples, api docs, or config files for development.
 
 I would say `picnic-basket-generator` provides the consumer with the bare minimum you should provide; but that is just my opinion, and I haven't even published yet so your grain of salt should be the size of the salt mines in Hutchinson, Kansas!
 
