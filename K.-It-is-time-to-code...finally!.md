@@ -1,7 +1,7 @@
 After all that setup & configuration work it's finally time for writing your package. I will be writing this package via the TDD methodology though so lets bring in what we need to get started:
 
 ```bash
-Yellow-Stone:picnic-basket-generator yogibear$ npm i -D babel-cli babel-jest enzyme eslint jest jest-cli react react-addons-test-utils react-dom react-test-renderer regenerator-runtime
+Yellow-Stone:picnic-basket-generator yogibear$ npm i -D babel-cli babel-jest jest jest-cli regenerator-runtime
 ```
 
 My `devDeps` are looking like this now:
@@ -64,9 +64,9 @@ In a brief summary what we have told `jest` to do is:
 I will need to update my test script for jest and we will go ahead and make a few more:
 ```json
 "scripts": {
-  "flow": "flow check src __tests__",
+  "flow": "flow check",
   "lint": "eslint src __tests__",
-  "pre-commit": "npm run lint && npm run flow && npm run test:coverage",
+  "precommit": "npm run lint && npm run flow && npm run test:coverage",
   "test": "cross-env BABEL_ENV=commonjs jest --config=.jestConfig.json",
   "test:coverage": "npm test -- --coverage",
   "test:watch": "npm test -- --watch"
@@ -75,7 +75,7 @@ I will need to update my test script for jest and we will go ahead and make a fe
 
 ### npm run flow && npm run lint
 
-When I want to _lint_ or _type-check_ I only want target my source code and my tests instead of everything in the project directory.
+When I want to _lint_ I only want target my source code and my tests instead of everything in the project directory and when _type-checking_ `flow` will read from the `.flowconfig` as well as all files with `/* @flow */` at the head of the file.
 
 ### npm run test
 
@@ -85,6 +85,6 @@ Utilizing `process.env.BABEL_ENV` from the `babel-cli` we can target specific en
 
 A cool little trick I learned in the tutorial by [@kentcdodds](https://github.com/kentcdodds) was the use of `--` with npm scripts. Normally I would have scripts that would say `jest` over and over again because I'm passing different flags, but with this little nugget of knowledge I can now run my `test` script and pass flags to that script.
 
-### npm run pre-commit
+### npm run precommit
 
-All the scripts I just made are for tasks I would want to carry out prior to committing code, so we will pass those as commands in our `pre-commit` script. We will pass the `test:coverage` script as our testing script because we will want to generate code coverage documents for our package.
+All the scripts I just made are for tasks I would want to carry out prior to committing code, so we will pass those as commands in our `precommit` script. We will pass the `test:coverage` script as our testing script because we will want to generate code coverage documents for our package.
