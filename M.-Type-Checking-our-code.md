@@ -5,7 +5,7 @@ const rcjh = (): string => 'ROCK CHALK JAYHAWK, KU!';
 
 export default rcjh;
 ```
-What we have declared in our code is that the function `rcjh()` should return a `string` as it's value. 
+What we have declared in our code is that the function `rcjh()` should return a `string` as its value. 
 
 If we were to add a function with parameters we could type-check our arguments as well:
 ```javascript
