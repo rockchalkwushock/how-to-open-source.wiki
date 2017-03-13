@@ -38,7 +38,7 @@ node_modules/
     react.js
     README.md
 ```
-So now all the code that `react.js` exposes through exports is made avaliable to your file all through that one import statement (we will talk about tree-shaking a little further down the road.)
+So now all the code that `react.js` exposes through exports is made avaliable to your file all through that one import statement.
 This is a very crucial part of your PJ because no one can consume your code if you aren't pointing to where they ought to consume it from!
 - `"files": [<string>]`
 
