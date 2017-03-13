@@ -11,14 +11,14 @@ Now we can run one of two commands `npm init` or `yarn init`:
 _Running `npm init`_
 ```bash
 Yellow-Stone:picnic-basket-generator yogibear$ npm init
-name: (picnic-basket-generator) # you can name this anything default is in ()
-version: (0.1.0) # same here
-description: Making picnic baskets for the web. # description of your project
-entry point: (index.js) # where the our consumer will export from, more on this later.
-test command: # we will make one of these a little later on so skip on past it.
-git repository: (https://github.com/theRealSlimYogi/open-source-project.git)
-keywords: open-source-project
-license: (MIT)
+? name: (picnic-basket-generator) # you can name this anything default is in ()
+? version: (0.1.0) # same here
+? description: Making picnic baskets for the web. # description of your project
+? entry point: (index.js) # where our consumer will export from, more on this later.
+? test command: # we will make one of these a little later on so skip on past it.
+? git repository: (https://github.com/theRealSlimYogi/open-source-project.git)
+? keywords: open-source-project
+? license: (MIT)
 
 {
   "name": "picnic-basket-generator",
