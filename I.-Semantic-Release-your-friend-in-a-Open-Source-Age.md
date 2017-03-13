@@ -1,21 +1,4 @@
-We are going to automate our publishing process with `semantic-release`. If you choose to forgo using this awesome tool here is a quick run down of what you will be doing in your CLI as frequently as you push code:
-
-```bash
-### Add feature, Patch bug, etc.
-### Bump PJ version according to SemVer
-git add -A
-git status ### check files committing are right
-### pre-commit checks: type-check, lint, test
-git commit -m "new feature/fixed bug." ### a meaningful commit message
-### CI builds dist/ or maybe you do if not using CI
-git tag 1.1.0
-git push
-git push --tags
-npm publish
-npm run info # check updated package.
-```
-
-I don't know about you but that is a lot to remember and my memory is garbage! So let's use what the community provided to us with `semantic-release`:
+We are going to automate our publishing process with `semantic-release`. You may forgo this if you wish too.
 
 First you will want to install `semantic-release` globally:
 ```bash
@@ -54,9 +37,6 @@ before_script:
   - npm prune
 after_success:
   - npm run semantic-release
-branches:
-  except:
-    - /^v\d+\.\d+\.\d+$/
 ```
 _`package.json`_
 ```json
@@ -96,7 +76,7 @@ If you want you can change your `version` back to whatever you are wanting to st
 
 Something that I have not really discussed at the this point and I'm sure many are thinking to themselves:
 
-> What is this Server he keeps talking about?
+> What is this SemVer he keeps talking about?
 
 To save myself keystrokes I'm going to refer you to a few great resources on this **extremely important** topic:
 
